@@ -1,8 +1,4 @@
 # 🌫️ AirSense : prédiction de la qualité de l'air à Tunis
-
-Projet de la matière **Développement avancé** (domaine Data Science), cycle d'ingénieur en informatique, iTeam University, 2026-2027.
-Auteurs : **Samar Alleni** et **Omar Mouelhi**.
-
 AirSense collecte des données réelles de pollution et de météo pour **Tunis**, les nettoie, entraîne des modèles de Machine Learning pour prévoir
 la concentration de **PM2.5 à +24 heures**, puis présente le résultat dans un **tableau de bord Streamlit** avec un niveau d'alerte (Bon / Moyen / Mauvais).
 
